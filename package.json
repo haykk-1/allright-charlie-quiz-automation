@@ -1,0 +1,25 @@
+{
+  "name": "allright-quiz-automation",
+  "version": "1.0.0",
+  "description": "Variant-agnostic test coverage for the Allright Charlie registration quiz",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:contract": "playwright test tests/funnel-contract.spec.ts",
+    "test:outcome": "playwright test tests/quiz-outcome.spec.ts",
+    "test:mobile": "playwright test --project=mobile-safari",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report",
+    "setup": "playwright install chromium webkit"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.1.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.115.0"
+  }
+}
