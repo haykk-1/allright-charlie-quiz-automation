@@ -145,21 +145,3 @@ Roughly in the order I'd pick them up:
 8. Accessibility and performance checks on the funnel, which this doesn't touch.
 
 ---
-
-## Questions
-
-Full list in [Part A §6](docs/PART-A-APPROACH.md); the ones that would change
-the design:
-
-1. **Is there a test tutor with guaranteed staging availability?** Blocks the
-   strongest assertion.
-2. **How should automation accounts be marked and cleaned up** — and do they
-   currently pollute funnel dashboards?
-3. **Can the experimentation platform emit a webhook on variant change?** That's
-   the highest-signal CI trigger, because the funnel changes *without a deploy* —
-   which is exactly why PR-triggered testing can't be the primary safety net.
-4. **Should this run against production?** That's where the paid traffic is, and
-   also where the data-pollution risk becomes real. A deliberate decision, not
-   mine to make unilaterally.
-5. **Is `FRONTEND_REGISTER_FUNNEL` a contract I can depend on,** or internal and
-   free to change?
