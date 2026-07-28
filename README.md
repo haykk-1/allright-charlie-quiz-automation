@@ -45,7 +45,7 @@ rules can't crack (see [Part A §2.2](docs/PART-A-APPROACH.md)).
 real lead** on staging each run. `test:contract` loads one screen and creates
 nothing — that's the one to wire into every PR.
 
-My development runs created roughly 10 accounts, IDs **852631–852646**, named
+My development runs created roughly a dozen accounts, IDs **852631–852648**, named
 `QA Parent` with `qa.automation.*@allright-qa.test` addresses and Ukrainian
 `+380` numbers. They can be deleted.
 
